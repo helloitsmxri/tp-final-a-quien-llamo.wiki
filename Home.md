@@ -1,5 +1,5 @@
 # GUÍA BÁSICA
-[01. ¿Cómo usar Github?](https://github.com/helloitsmxri/tp_final_portal-de-oficios/wiki/01.-Utilizar-GitHub)
+[01. ¿Cómo usar Github?](https://github.com/helloitsmxri/tp-final-a-quien-llamo/wiki/01.-Utilizar-GitHub)
 ***
 [02. Características del proyecto](https://github.com/helloitsmxri/tp_final_portal-de-oficios/wiki/02.-Caracter%C3%ADsticas-del-proyecto)
 ***
